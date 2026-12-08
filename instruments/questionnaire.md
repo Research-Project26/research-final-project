@@ -1,10 +1,10 @@
 # Cybersecurity Awareness and Online Practices Questionnaire
 
-Revised questionnaire — 8 December 2026.
+Revised questionnaire — 9 December 2026.
 
 [Open the questionnaire](https://docs.google.com/forms/d/e/1FAIpQLSeAfXV0OzS8Gs-FUnKYUeu9yU2Fo7WE22h7Awpf7N_q3qAVcQ/viewform)
 
-There are 29 questions, plus one for students choosing Other as their department. Eligibility, consent, gender and the Other department answer are required. All other questions are optional.
+All 29 questions are required.
 
 ## Page 1: Introduction and eligibility
 
@@ -21,7 +21,7 @@ Required. Choose one:
 - Yes
 - No
 
-Yes: page 2. No: page 8.
+Yes: page 2. No: page 7.
 
 ## Page 2: Consent
 
@@ -32,13 +32,13 @@ Required. Choose one:
 - Yes
 - No
 
-Yes: page 3. No: page 8.
+Yes: page 3. No: page 7.
 
 ## Page 3: Participant information
 
 What is your department or degree programme?
 
-Optional. Select one from the dropdown:
+Required. Select one from the dropdown:
 
 - Accounting and Finance
 - Biology
@@ -54,7 +54,6 @@ Optional. Select one from the dropdown:
 - Pharmacy
 - Physics
 - Statistics
-- Other — please specify
 
 What is your gender?
 
@@ -65,7 +64,7 @@ Required. Choose one:
 
 What is your current year of study?
 
-Optional. Choose one:
+Required. Choose one:
 
 - Year 1
 - Year 2
@@ -75,27 +74,17 @@ Optional. Choose one:
 - Year 6
 - Year 7
 
-Other department: continue to page 4. Otherwise, go to page 5.
+Continue to page 4.
 
-## Page 4: Other department or degree programme
-
-Shown only when Other is selected for department.
-
-Please write your department or degree programme.
-
-Required when shown. Short written answer.
-
-Continue to page 5.
-
-## Page 5: Safe online practices
+## Page 4: Safe online practices
 
 Think about the past three months.
 
 Choose Never, Rarely, Sometimes, Often, or Always.
 
-Choose “Not applicable / no opportunity” if the situation did not happen or the feature was unavailable. If you cannot remember or do not know, leave the question unanswered. Count updates installed automatically.
+Where offered, choose “Not Applicable” if the situation did not happen or the feature was unavailable. Count updates installed automatically. Please answer every question.
 
-All 12 questions are optional.
+All 12 questions are required. “Not Applicable” is offered for all practice questions except the question about checking a link before opening it.
 
 When creating or changing a password, how often did you choose one you were not using for another account?
 
@@ -127,15 +116,15 @@ When available, how often did you keep an extra sign-in check turned on, such as
 
 When you received a code to sign in to your account, how often did you keep it to yourself until you used it or it expired?
 
-Continue to page 6.
+Continue to page 5.
 
-## Page 6: Cybersecurity knowledge — your own understanding, part 1
+## Page 5: Cybersecurity knowledge — your own understanding, part 1
 
 Choose how much you agree with each statement about your current understanding.
 
 Strongly disagree / Disagree / Agree / Strongly agree
 
-These statements ask how much you think you understand. They are not a test with right or wrong answers. You may leave a statement unanswered if you cannot judge your understanding.
+These statements ask how much you think you understand. They are not a test with right or wrong answers. Please answer every statement.
 
 I understand why using the same password for different accounts can be risky.
 
@@ -149,15 +138,15 @@ I understand how fake messages can trick people into giving away account details
 
 I know how to check where a link will take me before opening it.
 
-Continue to page 7.
+Continue to page 6.
 
-## Page 7: Cybersecurity knowledge — your own understanding, part 2
+## Page 6: Cybersecurity knowledge — your own understanding, part 2
 
 Choose how much you agree with each statement about your current understanding.
 
 Strongly disagree / Disagree / Agree / Strongly agree
 
-These statements ask how much you think you understand. They are not a test with right or wrong answers. You may leave a statement unanswered if you cannot judge your understanding.
+These statements ask how much you think you understand. They are not a test with right or wrong answers. Please answer every statement.
 
 I know how to check that a public Wi-Fi network belongs to the place offering it.
 
@@ -171,11 +160,11 @@ I understand how an extra sign-in step, such as a code after my password, helps 
 
 I understand why I should keep one-time sign-in codes to myself.
 
-Submit after this page; skip page 8.
+Submit after this page; skip page 7.
 
 Confirmation message: “Thank you for taking part. Your response has been recorded.”
 
-## Page 8: Thank you — questionnaire ends here
+## Page 7: Thank you — questionnaire ends here
 
 Shown only when No is selected for eligibility or consent.
 
@@ -185,7 +174,7 @@ This questionnaire is only for AAU undergraduate students who agree to participa
 
 We adapted the questionnaire items from previous studies to suit our research objectives and target population. We also developed additional questions where necessary.
 
-The four agreement choices follow Titi (2026); the five frequency choices follow Bognár and Bottyán (2024). Artino et al. (2014) guided question design. The three-month period, Not applicable option and simpler wording are our choices.
+The four agreement choices follow Titi (2026); the five frequency choices follow Bognár and Bottyán (2024). Artino et al. (2014) guided question design. The three-month period, Not Applicable option and simpler wording are our choices.
 
 | Topic | Source and changes |
 | --- | --- |
