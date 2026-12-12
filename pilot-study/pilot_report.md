@@ -15,8 +15,8 @@ During the review, we found that respondents considered some questions confusing
 Changes made after the pilot:
 
 - Replaced confusing wording with simpler words and made the sign in questions clearer.
-- Replaced written department answers with 14 choices and Other, followed by a written answer when selected.
+- Replaced the written department question with a dropdown listing 14 departments.
 - Made the gender question required, with Male and Female as the choices.
-- Changed practice responses to Never, Rarely, Sometimes, Often and Always, with Not applicable / no opportunity.
+- Changed the practice choices to Never, Rarely, Sometimes, Often and Always. Added Not Applicable where relevant.
 - Kept the four agreement choices for self assessed knowledge.
 - Created a separate revised Form, keeping the original survey and responses unchanged.
