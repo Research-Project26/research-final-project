@@ -1,0 +1,13 @@
+item,behaviour,pct_risky,pct_not_applicable,applicable_n
+P07,Verify public Wi-Fi name,37.1,17.1,116
+P08,Check HTTPS on public Wi-Fi,35.4,41.4,82
+P01,Use a unique password,34.9,10.0,126
+P05,Verify unexpected requests,33.0,22.1,109
+P11,Use extra sign-in check,28.7,2.9,136
+P02,Avoid personal details in passwords,27.8,10.0,126
+P04,Install app updates,24.8,5.0,133
+P06,Check link address,24.3,0.0,140
+P03,Install system updates,21.6,4.3,134
+P10,Update antivirus,21.0,15.0,119
+P12,Keep sign-in codes private,17.6,10.7,125
+P09,Keep antivirus on,15.8,5.0,133

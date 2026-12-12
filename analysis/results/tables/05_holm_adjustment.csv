@@ -1,0 +1,7 @@
+comparison,outcome,p_unadjusted,p_holm,significant_unadjusted_05,significant_holm_05
+Year of study,Knowledge,0.2367,0.9469,False,False
+Year of study,Practice,0.2765,0.9469,False,False
+Gender,Knowledge,0.8475,0.9469,False,False
+Gender,Practice,0.0324,0.1618,True,False
+Field (Computing vs other),Knowledge,0.0152,0.091,True,False
+Field (Computing vs other),Practice,0.317,0.9469,False,False

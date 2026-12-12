@@ -1,0 +1,7 @@
+rule,description,excluded,remaining
+R1,Not a current AAU undergraduate,0,140
+R2,Did not consent,0,140
+R3,Exact duplicate submission,0,140
+R4,Out-of-range answer value,0,140
+R5,Fewer than 6 applicable practice items,0,140
+R6,No variation across both scales,0,140

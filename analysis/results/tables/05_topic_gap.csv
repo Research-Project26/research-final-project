@@ -1,0 +1,7 @@
+topic,knowledge_mean,practice_mean,gap_practice_minus_knowledge,n_paired,wilcoxon_p,spearman_rho_topic
+Passwords,62.499,54.067,-8.432,126,0.004,0.276
+Updates,57.619,62.768,5.149,140,0.216,0.267
+Phishing and links,55.833,56.875,1.042,140,0.82,0.194
+Public Wi-Fi,49.524,48.599,-0.925,116,0.967,0.067
+Antivirus,56.072,62.312,6.24,133,0.038,0.191
+Sign-in security,59.643,62.589,2.947,140,0.526,0.219
