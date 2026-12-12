@@ -1,19 +1,15 @@
 # Cybersecurity awareness questionnaire
 
-**Current version: 0.5, 5 December 2026.** Four-point agreement survey aligned with the approved proposal. Group review and a participant pilot are pending.
+[Open the Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeAfXV0OzS8Gs-FUnKYUeu9yU2Fo7WE22h7Awpf7N_q3qAVcQ/viewform)
 
-[Open the Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfS9aSTAZJp9DvYMb0D5DLTAj6cTjcJkmWudh6YEmmRvLSPow/viewform)
+Use the link above when inviting volunteers.
 
-The Form is published, with responses paused for review before the pilot. Use the responder link above, never the editor link, when inviting volunteers after group approval.
+All 29 questions are required. Two cover eligibility and consent, and three ask about department, gender and year of study. Students answer 12 questions about their online practices and rate their understanding of 12 cybersecurity topics.
 
-The questionnaire contains 29 questions: eligibility and consent, three participant-information questions, 12 reported-practice statements and 12 perceived-knowledge statements. Only eligibility and consent are required. Knowledge and practice both use Strongly disagree, Disagree, Agree and Strongly agree.
+The practice questions use five choices from Never to Always, with Not Applicable where relevant. The knowledge statements use four choices from Strongly disagree to Strongly agree.
 
 ## Files
 
-- [questionnaire.md](questionnaire.md): complete questionnaire text and response choices, preserved as a versioned snapshot.
-- [sources.md](sources.md): academic references, item adaptations and limits of the supporting evidence.
-- README.md: Google Form responder link, instrument description and current status.
-
-## Pilot status
-
-No pilot study has been conducted and no participant feedback is reported here. After group approval, the questionnaire will be piloted with 5–10 AAU undergraduates outside the research group. Actual feedback and any resulting changes will be documented under `pilot-study/` after the pilot.
+- [Questionnaire and answer choices](questionnaire.md)
+- [Sources and adaptations](sources.md)
+- [Pilot feedback and changes](../pilot-study/pilot_report.md)
