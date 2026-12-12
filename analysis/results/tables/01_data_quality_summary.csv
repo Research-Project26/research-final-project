@@ -1,0 +1,12 @@
+check,result
+Responses received,140.0
+Empty cells,0.0
+Exact duplicate submissions,0.0
+Not eligible / no consent,0.0
+Out-of-range values,0.0
+Straight-liners (all 12 knowledge or all 12 practice items identical),1.0
+"""Not Applicable"" answers on practice items (n)",201.0
+"""Not Applicable"" answers on practice items (%)",12.0
+"Most ""Not Applicable"" answers: item P08 (HTTPS on public Wi-Fi) (n)",58.0
+Submission window (minutes),8.7
+Valid responses retained,140.0

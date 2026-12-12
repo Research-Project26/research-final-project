@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Word/Excel temporary lock files (created while a file is open)
+~$*
+.~lock.*#
+
+# Raw survey data (keep private; the cleaned anonymised file is the shareable one)
+data/raw_survey_responses.csv

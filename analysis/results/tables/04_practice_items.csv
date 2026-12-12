@@ -1,0 +1,13 @@
+item,behaviour,topic,Never,Rarely,Sometimes,Often,Always,Not Applicable,applicable_n,pct_safe,pct_risky,pct_not_applicable,item_score_0_100
+P01,Use a unique password,Passwords,24,20,40,24,18,14,126,33.3,34.9,10.0,48.4
+P02,Avoid personal details in passwords,Passwords,14,21,25,34,32,14,126,52.4,27.8,10.0,59.7
+P03,Install system updates,Updates,10,19,35,39,31,6,134,52.2,21.6,4.3,61.6
+P04,Install app updates,Updates,11,22,21,42,37,7,133,59.4,24.8,5.0,63.5
+P05,Verify unexpected requests,Phishing and links,16,20,29,29,15,31,109,40.4,33.0,22.1,51.6
+P06,Check link address,Phishing and links,8,26,39,37,30,0,140,47.9,24.3,0.0,59.8
+P07,Verify public Wi-Fi name,Public Wi-Fi,22,21,39,19,15,24,116,29.3,37.1,17.1,46.6
+P08,Check HTTPS on public Wi-Fi,Public Wi-Fi,14,15,23,18,12,58,82,36.6,35.4,41.4,49.7
+P09,Keep antivirus on,Antivirus,10,11,33,36,43,7,133,59.4,15.8,5.0,67.1
+P10,Update antivirus,Antivirus,11,14,42,31,21,21,119,43.7,21.0,15.0,57.8
+P11,Use extra sign-in check,Sign-in security,16,23,27,36,34,4,136,51.5,28.7,2.9,59.0
+P12,Keep sign-in codes private,Sign-in security,5,17,37,20,46,15,125,52.8,17.6,10.7,67.0

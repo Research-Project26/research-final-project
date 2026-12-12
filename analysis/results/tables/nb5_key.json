@@ -1,0 +1,244 @@
+{
+  "rho": 0.37876731018603926,
+  "rho_p": 3.938905215595193e-06,
+  "rho_ci": [
+    0.227134116124065,
+    0.5124700316199394
+  ],
+  "pearson_r": 0.3671888263274558,
+  "pearson_p": 8.097731139118059e-06,
+  "n": 140,
+  "r2_rank": 0.14346467526556728,
+  "gap": {
+    "Passwords": {
+      "knowledge_mean": 62.499,
+      "practice_mean": 54.067,
+      "gap_practice_minus_knowledge": -8.432,
+      "n_paired": 126,
+      "wilcoxon_p": 0.004,
+      "spearman_rho_topic": 0.276
+    },
+    "Updates": {
+      "knowledge_mean": 57.619,
+      "practice_mean": 62.768,
+      "gap_practice_minus_knowledge": 5.149,
+      "n_paired": 140,
+      "wilcoxon_p": 0.216,
+      "spearman_rho_topic": 0.267
+    },
+    "Phishing and links": {
+      "knowledge_mean": 55.833,
+      "practice_mean": 56.875,
+      "gap_practice_minus_knowledge": 1.042,
+      "n_paired": 140,
+      "wilcoxon_p": 0.82,
+      "spearman_rho_topic": 0.194
+    },
+    "Public Wi-Fi": {
+      "knowledge_mean": 49.524,
+      "practice_mean": 48.599,
+      "gap_practice_minus_knowledge": -0.925,
+      "n_paired": 116,
+      "wilcoxon_p": 0.967,
+      "spearman_rho_topic": 0.067
+    },
+    "Antivirus": {
+      "knowledge_mean": 56.072,
+      "practice_mean": 62.312,
+      "gap_practice_minus_knowledge": 6.24,
+      "n_paired": 133,
+      "wilcoxon_p": 0.038,
+      "spearman_rho_topic": 0.191
+    },
+    "Sign-in security": {
+      "knowledge_mean": 59.643,
+      "practice_mean": 62.589,
+      "gap_practice_minus_knowledge": 2.947,
+      "n_paired": 140,
+      "wilcoxon_p": 0.526,
+      "spearman_rho_topic": 0.219
+    }
+  },
+  "year": {
+    "knowledge": {
+      "H": 2.8817001974729024,
+      "p": 0.23672643227962042,
+      "table": {
+        "Year 2": {
+          "n": 56,
+          "mean": 60.76,
+          "sd": 24.61,
+          "median": 61.11
+        },
+        "Year 3": {
+          "n": 56,
+          "mean": 54.66,
+          "sd": 23.97,
+          "median": 54.17
+        },
+        "Year 4": {
+          "n": 28,
+          "mean": 53.47,
+          "sd": 21.47,
+          "median": 52.78
+        }
+      }
+    },
+    "practice": {
+      "H": 2.5710825171544416,
+      "p": 0.27650088464727385,
+      "table": {
+        "Year 2": {
+          "n": 56,
+          "mean": 60.74,
+          "sd": 17.92,
+          "median": 63.64
+        },
+        "Year 3": {
+          "n": 56,
+          "mean": 58.16,
+          "sd": 21.02,
+          "median": 59.76
+        },
+        "Year 4": {
+          "n": 28,
+          "mean": 52.95,
+          "sd": 22.74,
+          "median": 58.12
+        }
+      }
+    }
+  },
+  "gender": {
+    "knowledge": {
+      "group_a": "Female",
+      "group_b": "Male",
+      "n_a": 75,
+      "n_b": 65,
+      "mean_a": 56.222133333333346,
+      "mean_b": 57.606615384615374,
+      "sd_a": 24.70176218100334,
+      "sd_b": 22.90721183362097,
+      "median_a": 58.33,
+      "median_b": 61.11,
+      "U": 2391.0,
+      "p_mwu": 0.8474736218985243,
+      "rank_biserial": -0.019076923076923102,
+      "welch_t": -0.3438858252432593,
+      "p_welch": 0.7314580356922862,
+      "cohen_d": -0.058119276422116145
+    },
+    "practice": {
+      "group_a": "Female",
+      "group_b": "Male",
+      "n_a": 75,
+      "n_b": 65,
+      "mean_a": 61.16266666666667,
+      "mean_b": 54.66892307692308,
+      "sd_a": 20.82958462129035,
+      "sd_b": 19.158429535314614,
+      "median_a": 63.64,
+      "median_b": 54.55,
+      "U": 2950.0,
+      "p_mwu": 0.032368373732210874,
+      "rank_biserial": 0.21025641025641018,
+      "welch_t": 1.9206033826520144,
+      "p_welch": 0.056851903109044165,
+      "cohen_d": 0.3245012493740292
+    }
+  },
+  "field": {
+    "knowledge": {
+      "group_a": "Computing",
+      "group_b": "Non-computing",
+      "n_a": 20,
+      "n_b": 120,
+      "mean_a": 68.19449999999999,
+      "mean_b": 54.976666666666674,
+      "sd_a": 24.307223633921538,
+      "sd_b": 23.29608490688501,
+      "median_a": 72.22,
+      "median_b": 52.78,
+      "U": 1608.0,
+      "p_mwu": 0.01516387863285343,
+      "rank_biserial": 0.3400000000000001,
+      "welch_t": 2.2646886452563932,
+      "p_welch": 0.032393787210388096,
+      "cohen_d": 0.555207314535017
+    },
+    "practice": {
+      "group_a": "Computing",
+      "group_b": "Non-computing",
+      "n_a": 20,
+      "n_b": 120,
+      "mean_a": 60.8325,
+      "mean_b": 57.70024999999999,
+      "sd_a": 25.189014287769854,
+      "sd_b": 19.412018475200167,
+      "median_a": 68.465,
+      "median_b": 60.21,
+      "U": 1368.5,
+      "p_mwu": 0.3169755238413159,
+      "rank_biserial": 0.14041666666666663,
+      "welch_t": 0.5304744024435316,
+      "p_welch": 0.6008873778572085,
+      "cohen_d": 0.1392927914467909
+    }
+  },
+  "dept": {
+    "knowledge_H": 10.055900111031487,
+    "knowledge_p": 0.6893569508736862,
+    "practice_H": 2.98414539694483,
+    "practice_p": 0.9979908595748075
+  },
+  "holm": [
+    {
+      "comparison": "Year of study",
+      "outcome": "Knowledge",
+      "p_unadjusted": 0.23672643227962042,
+      "p_holm": 0.9469057291184817,
+      "significant_unadjusted_05": false,
+      "significant_holm_05": false
+    },
+    {
+      "comparison": "Year of study",
+      "outcome": "Practice",
+      "p_unadjusted": 0.27650088464727385,
+      "p_holm": 0.9469057291184817,
+      "significant_unadjusted_05": false,
+      "significant_holm_05": false
+    },
+    {
+      "comparison": "Gender",
+      "outcome": "Knowledge",
+      "p_unadjusted": 0.8474736218985243,
+      "p_holm": 0.9469057291184817,
+      "significant_unadjusted_05": false,
+      "significant_holm_05": false
+    },
+    {
+      "comparison": "Gender",
+      "outcome": "Practice",
+      "p_unadjusted": 0.032368373732210874,
+      "p_holm": 0.16184186866105438,
+      "significant_unadjusted_05": true,
+      "significant_holm_05": false
+    },
+    {
+      "comparison": "Field (Computing vs other)",
+      "outcome": "Knowledge",
+      "p_unadjusted": 0.01516387863285343,
+      "p_holm": 0.09098327179712058,
+      "significant_unadjusted_05": true,
+      "significant_holm_05": false
+    },
+    {
+      "comparison": "Field (Computing vs other)",
+      "outcome": "Practice",
+      "p_unadjusted": 0.3169755238413159,
+      "p_holm": 0.9469057291184817,
+      "significant_unadjusted_05": false,
+      "significant_holm_05": false
+    }
+  ]
+}
