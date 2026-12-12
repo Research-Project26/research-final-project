@@ -1,0 +1,63 @@
+{
+  "mean": 56.86492857142858,
+  "sd": 23.81028586440116,
+  "median": 58.33,
+  "min": 5.56,
+  "max": 100.0,
+  "alpha": 0.8814288849762242,
+  "shapiro_p": 0.003361435338525406,
+  "bands": {
+    "Low (0-33)": 20.0,
+    "Moderate (34-66)": 42.1,
+    "High (67-100)": 37.9
+  },
+  "band_n": {
+    "Low (0-33)": 28,
+    "Moderate (34-66)": 59,
+    "High (67-100)": 53
+  },
+  "item_pct_agree": {
+    "K01": 66.4,
+    "K02": 64.3,
+    "K03": 62.9,
+    "K04": 60.7,
+    "K05": 60.7,
+    "K06": 55.7,
+    "K07": 40.7,
+    "K08": 52.9,
+    "K09": 59.3,
+    "K10": 50.0,
+    "K11": 57.9,
+    "K12": 66.4
+  },
+  "item_label": {
+    "K01": "Why password reuse is risky",
+    "K02": "Choose a hard-to-guess password",
+    "K03": "How system updates protect",
+    "K04": "Check whether apps need updates",
+    "K05": "How fake messages trick people",
+    "K06": "Check where a link goes",
+    "K07": "Check public Wi-Fi belongs to the venue",
+    "K08": "How HTTPS protects data",
+    "K09": "What antivirus does",
+    "K10": "Check antivirus needs an update",
+    "K11": "How an extra sign-in step helps",
+    "K12": "Why sign-in codes stay private"
+  },
+  "topic_mean": {
+    "Passwords": 62.5,
+    "Updates": 57.6,
+    "Phishing and links": 55.8,
+    "Public Wi-Fi": 49.5,
+    "Antivirus": 56.1,
+    "Sign-in security": 59.6
+  },
+  "topic_pct_both": {
+    "Passwords": 52.1,
+    "Updates": 47.9,
+    "Phishing and links": 41.4,
+    "Public Wi-Fi": 32.1,
+    "Antivirus": 40.7,
+    "Sign-in security": 48.6
+  }
+}

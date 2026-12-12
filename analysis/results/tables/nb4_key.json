@@ -1,0 +1,97 @@
+{
+  "mean": 58.14771428571428,
+  "sd": 20.26191445722089,
+  "median": 60.89,
+  "min": 9.09,
+  "max": 97.73,
+  "alpha": 0.8858853444951882,
+  "shapiro_p": 0.09329310667877044,
+  "bands": {
+    "Low (0-33)": 11.4,
+    "Moderate (34-66)": 55.0,
+    "High (67-100)": 33.6
+  },
+  "band_n": {
+    "Low (0-33)": 16,
+    "Moderate (34-66)": 77,
+    "High (67-100)": 47
+  },
+  "item_pct_safe": {
+    "P01": 33.3,
+    "P02": 52.4,
+    "P03": 52.2,
+    "P04": 59.4,
+    "P05": 40.4,
+    "P06": 47.9,
+    "P07": 29.3,
+    "P08": 36.6,
+    "P09": 59.4,
+    "P10": 43.7,
+    "P11": 51.5,
+    "P12": 52.8
+  },
+  "item_pct_risky": {
+    "P01": 34.9,
+    "P02": 27.8,
+    "P03": 21.6,
+    "P04": 24.8,
+    "P05": 33.0,
+    "P06": 24.3,
+    "P07": 37.1,
+    "P08": 35.4,
+    "P09": 15.8,
+    "P10": 21.0,
+    "P11": 28.7,
+    "P12": 17.6
+  },
+  "item_pct_na": {
+    "P01": 10.0,
+    "P02": 10.0,
+    "P03": 4.3,
+    "P04": 5.0,
+    "P05": 22.1,
+    "P06": 0.0,
+    "P07": 17.1,
+    "P08": 41.4,
+    "P09": 5.0,
+    "P10": 15.0,
+    "P11": 2.9,
+    "P12": 10.7
+  },
+  "item_label": {
+    "P01": "Use a unique password",
+    "P02": "Avoid personal details in passwords",
+    "P03": "Install system updates",
+    "P04": "Install app updates",
+    "P05": "Verify unexpected requests",
+    "P06": "Check link address",
+    "P07": "Verify public Wi-Fi name",
+    "P08": "Check HTTPS on public Wi-Fi",
+    "P09": "Keep antivirus on",
+    "P10": "Update antivirus",
+    "P11": "Use extra sign-in check",
+    "P12": "Keep sign-in codes private"
+  },
+  "item_applicable": {
+    "P01": 126,
+    "P02": 126,
+    "P03": 134,
+    "P04": 133,
+    "P05": 109,
+    "P06": 140,
+    "P07": 116,
+    "P08": 82,
+    "P09": 133,
+    "P10": 119,
+    "P11": 136,
+    "P12": 125
+  },
+  "topic_mean": {
+    "Passwords": 54.1,
+    "Updates": 62.8,
+    "Phishing and links": 56.9,
+    "Public Wi-Fi": 48.6,
+    "Antivirus": 62.3,
+    "Sign-in security": 62.6
+  }
+}

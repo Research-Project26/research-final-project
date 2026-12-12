@@ -1,0 +1,13 @@
+item,statement,topic,Strongly disagree,Disagree,Agree,Strongly agree,n_agree,pct_agree,pct_disagree,item_score_0_100
+K01,Why password reuse is risky,Passwords,20,27,41,52,93,66.4,33.6,63.1
+K02,Choose a hard-to-guess password,Passwords,17,33,43,47,90,64.3,35.7,61.9
+K03,How system updates protect,Updates,30,22,48,40,88,62.9,37.1,56.7
+K04,Check whether apps need updates,Updates,26,29,38,47,85,60.7,39.3,58.6
+K05,How fake messages trick people,Phishing and links,23,32,41,44,85,60.7,39.3,58.6
+K06,Check where a link goes,Phishing and links,29,33,44,34,78,55.7,44.3,53.1
+K07,Check public Wi-Fi belongs to the venue,Public Wi-Fi,37,46,29,28,57,40.7,59.3,44.8
+K08,How HTTPS protects data,Public Wi-Fi,31,35,29,45,74,52.9,47.1,54.3
+K09,What antivirus does,Antivirus,22,35,35,48,83,59.3,40.7,59.3
+K10,Check antivirus needs an update,Antivirus,25,45,33,37,70,50.0,50.0,52.9
+K11,How an extra sign-in step helps,Sign-in security,31,28,35,46,81,57.9,42.1,56.2
+K12,Why sign-in codes stay private,Sign-in security,17,30,44,49,93,66.4,33.6,63.1
