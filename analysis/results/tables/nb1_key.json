@@ -18,7 +18,15 @@
     "P11": 4,
     "P12": 15
   },
-  "span_min": 8.716666666666667,
-  "median_gap_s": 2.0,
+  "span_min": 5283.283333333334,
+  "median_gap_s": 955.0,
+  "first": "8 December 2026",
+  "last": "11 December 2026",
+  "per_day": {
+    "08 Dec 2026": 30,
+    "09 Dec 2026": 33,
+    "10 Dec 2026": 43,
+    "11 Dec 2026": 34
+  },
   "min_applicable": 6
 }

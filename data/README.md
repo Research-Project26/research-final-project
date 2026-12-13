@@ -15,3 +15,6 @@
 
 ## Run order
 Run notebooks in `analysis/` from 01 to 05. Each notebook reads `data/` and writes to `analysis/results/tables` and `analysis/results/charts`.
+
+## Data collection
+Responses were collected from 8 to 11 December 2026 (see the submission timestamps in the raw file). Timestamps are used only to check the collection period; they are not used in the analysis and are removed from the cleaned file.
