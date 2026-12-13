@@ -1,0 +1,31 @@
+{
+  "year": {
+    "Year 2": 56.0,
+    "Year 3": 56.0,
+    "Year 4": 28.0
+  },
+  "year_pct": {
+    "Year 2": 40.0,
+    "Year 3": 40.0,
+    "Year 4": 20.0
+  },
+  "gender": {
+    "Female": 75.0,
+    "Male": 65.0
+  },
+  "gender_pct": {
+    "Female": 53.6,
+    "Male": 46.4
+  },
+  "group": {
+    "Non-computing": 120.0,
+    "Computing": 20.0
+  },
+  "group_pct": {
+    "Non-computing": 85.7,
+    "Computing": 14.3
+  },
+  "chi_gender_year_p": 0.7503770336920744,
+  "chi_gender_field_p": 0.9173479823613091,
+  "chi_year_field_p": 1.0
+}
